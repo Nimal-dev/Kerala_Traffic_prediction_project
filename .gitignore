@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environments
+trafficenv/
+env/
+venv/
+.env
+
+# Large Files & Data
+*.pkl
+*.csv
+traffic_model.pkl
+kerala_districts_traffic.csv
+App/traffic_model.pkl
+App/kerala_districts_traffic.csv
+
+# IDEs
+.vscode/
+.idea/
